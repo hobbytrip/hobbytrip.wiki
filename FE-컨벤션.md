@@ -1,5 +1,3 @@
-<br />
-
 ## FE 컨벤션
 
 `HobbyTrip` JavaScript Style Guide는 [Airbnb JavaScrpit Style Guide](https://github.com/airbnb/javascript#airbnb-javascript-style-guide-)를 기준으로 작성되었습니다.
