@@ -34,7 +34,7 @@
 1. 파라미터의 개수가 3개 이상이면 각 파라미터를 쉼표 (`,`) 단위로 줄바꿈합니다.
 2. 파라미터의 개수가 3개 미만이지만 타입 혹은 변수명의 길이로 인해 열 제한(120자)을 초과할 경우 각 파라미터를 쉼표 (`,`) 단위로 줄바꿈합니다.
     
-    ```java
+    ```kotlin
     public Line(List<Station> stations) {
     		this.id = id;
     		this.name = name;
@@ -54,7 +54,7 @@
     
 3. 한 줄에는 한 개의 점(`.`)만 허용합니다.
     
-    ```java
+    ```kotlin
     memberRepository.findAll()
     		.stream()
     		.map()
@@ -100,7 +100,7 @@
     - 예외테스트의 경우, 어떤 예외인지까지 명시
 - 바디에 `given`, `when`, `then` 주석을 반드시 붙입니다.
 
-```java
+```kotlin
 void createTopic_Success() {
 		// 성공 테스트
 }
