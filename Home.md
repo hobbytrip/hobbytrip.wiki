@@ -1,13 +1,12 @@
 ##  Ground Rule
 
-
-* [팀소개]
-* [프로젝트 소개]
-* [Git Branch 전략]
-* [커밋 컨벤션]
+* [팀소개](https://github.com/hobbytrip/hobbytrip/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C)
+* [프로젝트 소개](https://github.com/hobbytrip/hobbytrip/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%86%8C%EA%B0%9C)
+* [Git Branch 전략](https://github.com/hobbytrip/hobbytrip/wiki/Git-Branch-%EC%A0%84%EB%9E%B5)
+* [커밋 컨벤션](https://github.com/hobbytrip/hobbytrip/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 * 코드 컨벤션
-  * [BE 컨벤션]
-  * [FE 컨벤션]
+  * [BE 컨벤션](https://github.com/hobbytrip/hobbytrip/wiki/BE-%EC%BB%A8%EB%B2%A4%EC%85%98)
+  * [FE 컨벤션](https://github.com/hobbytrip/hobbytrip/wiki/FE-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 <br>
 <br>
