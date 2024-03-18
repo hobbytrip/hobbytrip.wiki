@@ -1,15 +1,16 @@
-# FE 컨벤션
+<br />
+
+## FE 컨벤션
 
 `HobbyTrip` JavaScript Style Guide는 [Airbnb JavaScrpit Style Guide](https://github.com/airbnb/javascript#airbnb-javascript-style-guide-)를 기준으로 작성되었습니다.
 
 Airbnb JavaScrpit Style Guide와 다른 부분, 추가적인 부분을 아래 명시합니다.
 새로 추가된 부분은 ✨를 표기하였습니다.
 
-
 ***
 <br />
 
-# ✨변수
+## ✨변수
 - Boolean 타입 변수는 is 과 같은 prefix를 붙인다.
 
 ```jsx
@@ -42,7 +43,7 @@ const setName = () => {};
 ```
 <br />
 
-# ✨컴포넌트
+## ✨컴포넌트
 
 - 컴포넌트는 화살표 함수로 작성하고 `export default`로 내보낸다
 
@@ -52,7 +53,7 @@ const Example = () => {};
 export default Example;
 ```
 <br />
-# ✨**파일 네이밍**
+## ✨**파일 네이밍**
 
 - 리액트 컴포넌트를 정의한 파일은 파스칼 케이스로 적는다.
 
@@ -68,7 +69,7 @@ LogComponent.jsx
 useLog.ts
 ```
 <br />
-# ✨Style
+## ✨Style
 
 - CSS는 CSS.module을 사용하여 모듈화 한다.
 - 공통으로 사용하는 Color 와 Font 는 변수로 만들어 사용한다.
@@ -81,7 +82,7 @@ border : solid 2px #000000
 border : solid 2px var(--color-example)
 ```
 <br />
-# ✨Iteration
+## ✨Iteration
 
 - `for-in`이나 `for-of`같은 루프 대신 자바스크립트의 고차함수를 사용
 
