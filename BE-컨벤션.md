@@ -2,7 +2,7 @@
 
 ### **BE 코드 컨벤션**
 
-`hobbytip은 Java Style Guide`는 [우아한테크코스 Java Style Guide](https://github.com/woowacourse/woowacourse-docs/tree/main/styleguide/java)를 기준으로 작성되었습니다.
+`hobbytip Java Style Guide`는 [우아한테크코스 Java Style Guide](https://github.com/woowacourse/woowacourse-docs/tree/main/styleguide/java)를 기준으로 작성되었습니다.
 
 `우아한테크코스 Java Style Guide`와 다른 부분, 추가적인 부분을 아래 명시합니다.
 
@@ -34,7 +34,7 @@
 1. 파라미터의 개수가 3개 이상이면 각 파라미터를 쉼표 (`,`) 단위로 줄바꿈합니다.
 2. 파라미터의 개수가 3개 미만이지만 타입 혹은 변수명의 길이로 인해 열 제한(120자)을 초과할 경우 각 파라미터를 쉼표 (`,`) 단위로 줄바꿈합니다.
     
-    ```markdown
+    ```java
     public Line(List<Station> stations) {
     		this.id = id;
     		this.name = name;
@@ -54,7 +54,7 @@
     
 3. 한 줄에는 한 개의 점(`.`)만 허용합니다.
     
-    ```markdown
+    ```java
     memberRepository.findAll()
     		.stream()
     		.map()
@@ -100,7 +100,7 @@
     - 예외테스트의 경우, 어떤 예외인지까지 명시
 - 바디에 `given`, `when`, `then` 주석을 반드시 붙입니다.
 
-```markdown
+```java
 void createTopic_Success() {
 		// 성공 테스트
 }
