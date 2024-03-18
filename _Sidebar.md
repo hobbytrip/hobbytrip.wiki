@@ -8,8 +8,7 @@
   * [BE 컨벤션](https://github.com/hobbytrip/hobbytrip/wiki/BE-%EC%BB%A8%EB%B2%A4%EC%85%98)
   * [FE 컨벤션](https://github.com/hobbytrip/hobbytrip/wiki/FE-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-<br>
-<br>
+
 
 ###  기획 문서
 
@@ -29,8 +28,7 @@
 * [인프라 구조](https://github.com/hobbytrip/hobbytrip/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%A1%B0)
 * [ERD](https://github.com/hobbytrip/hobbytrip/wiki/ERD)
 
-<br>
-<br>
+
 
 ### 운영 문서
 
