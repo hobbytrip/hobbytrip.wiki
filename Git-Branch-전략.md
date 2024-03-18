@@ -8,6 +8,6 @@
 
 |브랜치|역할|규칙|
 |------|---|---|
-|Main|운영 서버 배포|* 운영 서버에 배포되는 branch|
-|develop|개발 서버 배포|* 개발 서버에 배포되는 branch|
-|dev|신규 기능 추가|* Issue별 기능 단위로 생성되는 branch|
+|Main|운영 서버 배포|운영 서버에 배포되는 branch|
+|develop|개발 서버 배포|개발 서버에 배포되는 branch|
+|dev|신규 기능 추가|Issue별 기능 단위로 생성되는 branch|
