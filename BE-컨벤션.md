@@ -2,7 +2,7 @@
 
 ### **BE 코드 컨벤션**
 
-`hobbytip은 Java Style Guide`는 `[우아한테크코스 Java Style Guide](https://github.com/woowacourse/woowacourse-docs/tree/main/styleguide/java)`를 기준으로 작성되었습니다.
+`hobbytip은 Java Style Guide`는 [우아한테크코스 Java Style Guide](https://github.com/woowacourse/woowacourse-docs/tree/main/styleguide/java)를 기준으로 작성되었습니다.
 
 `우아한테크코스 Java Style Guide`와 다른 부분, 추가적인 부분을 아래 명시합니다.
 
