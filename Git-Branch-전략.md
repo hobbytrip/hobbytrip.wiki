@@ -3,6 +3,9 @@
 
 <img width="7472" alt="FigJam Basics (한국어) (Community)" src="https://github.com/hobbytrip/hobbytrip/assets/75834815/12516dbd-7d63-4791-ae3f-7021f2d63eee">
 
+<br>
+<br>
+
 |브랜치|역할|규칙|
 |------|---|---|
 |Main|운영 서버 배포|* 운영 서버에 배포되는 branch|
