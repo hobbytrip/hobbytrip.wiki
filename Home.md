@@ -1,7 +1,6 @@
 #  Ground Rule
 
 
-***
 * 팀소개
 * 프로젝트 소개
 * Git Branch 전략
