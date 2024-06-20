@@ -1384,6 +1384,10 @@ fetch("http://localhost:8080/forum", requestOptions)
 }
 ```
 
+
+***
+
+
 # 채팅 서버
 
 ## DM 구독
@@ -3476,6 +3480,9 @@ fetch("http://localhost:8080/forum", requestOptions)
 (해당 없음)
 
 
+***
+
+
 # 알림 서버
 <img width="1212" alt="스크린샷 2024-06-20 19 29 38" src="https://github.com/hobbytrip/hobbytrip/assets/75834815/8e069b52-3f3c-4fda-92f7-cc0d3a16fa1f">
 
@@ -3659,6 +3666,10 @@ fetch("http://localhost:8080/forum", requestOptions)
 }
 ```
 
+
+***
+
+
 # 미디어 시그널링 서버
 <img width="1169" alt="스크린샷 2024-06-20 19 16 55" src="https://github.com/hobbytrip/hobbytrip/assets/75834815/c2651d10-3f48-49b8-b888-7e44a67ebb34">
 
@@ -3735,6 +3746,10 @@ ws://fittrip.site:5443/sessionId=sessionId&token=tok_token
 }
 ```
 
+
+***
+
+
 ## 서버 유저 상태 정보 요청
 | 항목 | 내용 |
 |---|---|
@@ -3810,6 +3825,9 @@ ws://fittrip.site:5443/sessionId=sessionId&token=tok_token
             "userId": 1
         }
     }
+
+
+***
 
 
 # 유저 서비스 API 명세서
